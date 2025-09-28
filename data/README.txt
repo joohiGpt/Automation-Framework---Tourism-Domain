@@ -1,0 +1,1 @@
+The Java test will create `data/expected_stations.xlsx` at runtime if missing with sample expected station names (e.g., DELHI, DEL).

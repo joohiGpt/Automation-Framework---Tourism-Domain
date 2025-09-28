@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="ErailSuite">
+  <test name="ErailTests">
+    <classes>
+      <class name="tests.ErailTest"/>
+    </classes>
+  </test>
+</suite>
